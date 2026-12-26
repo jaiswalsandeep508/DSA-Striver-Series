@@ -9,7 +9,8 @@ public class Patterns {
         // pattern6(5);
         // pattern7(5);
         // pattern8(5);
-        pattern9(5);
+        // pattern9(5);
+        pattern10(5);
     }
 
     public static void pattern1(int n) {
@@ -114,6 +115,22 @@ public class Patterns {
 
             for(int j =1;j<=2*i-1;j++){
                 System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+
+    public static void pattern10(int n) {
+        for(int i=1;i<=n;i++) {
+            for(int j=1;j<=i;j++){
+                System.out.print("* ");
+            }
+            System.out.println();
+        } 
+        
+        for(int i=1;i<=n-1;i++){
+            for(int j=1;j<=n-i;j++){
+                System.out.print("* ");
             }
             System.out.println();
         }
