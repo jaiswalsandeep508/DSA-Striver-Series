@@ -6,7 +6,8 @@ public class Patterns {
         // pattern3(5);
         // pattern4(5);
         // pattern5(5);
-        pattern6(5);
+        // pattern6(5);
+        pattern7(5);
     }
 
     public static void pattern1(int n) {
@@ -63,5 +64,18 @@ public class Patterns {
             }
             System.out.println();
         } 
+    }
+
+    public static void pattern7(int n) {
+        for(int i=1;i<=n;i++) {
+           for(int j=1;j<=n-i;j++){
+                System.out.print(" ");
+           }
+
+           for(int k=1;k<=2*i-1;k++){
+                System.out.print("*");
+           }
+           System.out.println();
+        }
     }
 }
