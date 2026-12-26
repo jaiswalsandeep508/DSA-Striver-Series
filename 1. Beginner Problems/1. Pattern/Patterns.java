@@ -14,7 +14,8 @@ public class Patterns {
         // pattern11(5);
         // pattern12(5);
         // pattern13(5);
-        pattern14(5);
+        // pattern14(5);
+        pattern15(5);
     }
 
     public static void pattern1(int n) {
@@ -190,6 +191,19 @@ public class Patterns {
                 System.out.print(ch + " ");
                 ch++;
             }
+            System.out.println();
+        }
+    }
+
+    public static void pattern15(int n) {
+        for(int i=1;i<=n;i++) {
+            char ch = 'A';
+            for(int j=1;j<=n-i+1;j++){
+                System.out.print(ch + " ");
+                ch++;
+            }
+
+           
             System.out.println();
         }
     }
