@@ -5,7 +5,34 @@ public class BasicQuestionByJava {
         // reverseNumber(1534236469);
         // checkPalindrome(12321);
         // largestDigit(-1234567);
-        factorial(5);
+        // factorial(5);
+        isArmstrong(153);
+    }
+
+    public static void isArmstrong(int n) {
+        int originalNumber = n;
+        int sum = 0;
+        int digits = 0;
+        n = Math.abs(n);
+
+        int temp = n;
+        while (temp > 0) {
+            digits++;
+            temp /= 10;
+        }
+
+        temp = n;
+        while (temp > 0) {
+            int digit = temp % 10;
+            sum += Math.pow(digit, digits);
+            temp /= 10;
+        }
+
+        if (originalNumber == sum) {
+            System.out.println("Armstrong");
+        } else {
+            System.out.println("Not Armstrong");
+        }
     }
 
     public static void factorial(int n) {
