@@ -4,7 +4,16 @@ public class BasicQuestionByJava {
         // noOfOddDigits(123456789);
         // reverseNumber(1534236469);
         // checkPalindrome(12321);
-        largestDigit(-1234567);
+        // largestDigit(-1234567);
+        factorial(5);
+    }
+
+    public static void factorial(int n) {
+        long fact = 1;
+        for(int i = 1; i <= n; i++) {
+            fact *= i;
+        }
+        System.out.println(fact);
     }
 
     public static void largestDigit(int n) {

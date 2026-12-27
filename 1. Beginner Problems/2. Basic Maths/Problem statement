@@ -60,3 +60,17 @@ Input: n = 25
 Output: 5
 
 Explanation: The largest digit in 25 is 5.
+
+
+
+------------------------------------------6. Factorial of a given number ---------------------------------------------
+You are given an integer n. Return the value of n! or n factorial.
+
+Factorial of a number is the product of all positive integers less than or equal to that number.
+
+Example 1:
+Input: n = 2
+
+Output: 2
+
+Explanation: 2! = 1 * 2 = 2.
