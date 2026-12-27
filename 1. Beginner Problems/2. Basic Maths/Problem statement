@@ -49,3 +49,14 @@ Output: true
 Explanation: When read from left to right : 121.
 
 When read from right to left : 121.
+
+
+------------------------------------------5. Return the Largest Digit in a Number ---------------------------------------------
+You are given an integer n. Return the largest digit present in the number.
+
+Example 1:
+Input: n = 25
+
+Output: 5
+
+Explanation: The largest digit in 25 is 5.

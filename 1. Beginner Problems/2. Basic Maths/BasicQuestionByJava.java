@@ -3,7 +3,24 @@ public class BasicQuestionByJava {
         // noOfDigits(0);
         // noOfOddDigits(123456789);
         // reverseNumber(1534236469);
-        checkPalindrome(12321);
+        // checkPalindrome(12321);
+        largestDigit(-1234567);
+    }
+
+    public static void largestDigit(int n) {
+        int largest = 0;
+        n = Math.abs(n);
+        if (n == 0) {
+            largest = 0;
+        }
+        while (n > 0) {
+            int digit = n % 10;
+            if (digit > largest) {
+                largest = digit;
+            }
+            n = n / 10;
+        }
+        System.out.println(largest);
     }
 
     public static void checkPalindrome(int n) {
