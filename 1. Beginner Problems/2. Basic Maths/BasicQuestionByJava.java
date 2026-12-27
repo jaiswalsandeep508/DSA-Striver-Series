@@ -1,7 +1,24 @@
 public class BasicQuestionByJava {
     public static void main(String[] args) {
         // noOfDigits(0);
-        noOfOddDigits(123456789);
+        // noOfOddDigits(123456789);
+        reverseNumber(1534236469);
+    }
+
+    public static void reverseNumber(int n) {
+        long rev = 0;
+        long newNumber = Math.abs((long) n);
+
+        while (newNumber > 0) {
+            rev = rev * 10 + newNumber % 10;
+            newNumber = newNumber / 10;
+        }
+
+        if (n < 0) {
+            rev = -rev;
+        }
+
+        System.out.println(rev);
     }
 
     public static void noOfDigits(int n) {
