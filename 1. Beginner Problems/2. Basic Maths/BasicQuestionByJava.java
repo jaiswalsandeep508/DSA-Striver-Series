@@ -6,9 +6,24 @@ public class BasicQuestionByJava {
         // checkPalindrome(12321);
         // largestDigit(-1234567);
         // factorial(5);
-        isArmstrong(153);
+        // isArmstrong(153);
+        isPerfectNumber(28);
     }
 
+    public static void isPerfectNumber(int n) {
+        int sum = 0;
+        for(int i = 1; i <= n/2; i++) {
+            if(n % i == 0) {
+                sum += i;
+            }
+        }
+        if(sum == n) {
+            System.out.println("Perfect Number");
+        } else {
+            System.out.println("Not Perfect Number");
+        }
+    }
+    
     public static void isArmstrong(int n) {
         int originalNumber = n;
         int sum = 0;

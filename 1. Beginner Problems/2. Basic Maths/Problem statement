@@ -91,3 +91,19 @@ Explanation: Number of digits : 3.
 13 + 53 + 33 = 1 + 125 + 27 = 153.
 
 Therefore, it is an Armstrong number.
+
+
+
+------------------------------------------8. Check for Perfect Number ---------------------------------------------
+You are given an integer n. You need to check if the number is a perfect number or not. Return true if it is a perfect number, otherwise, return false.
+
+A perfect number is a number whose proper divisors (excluding the number itself) add up to the number itself.
+
+Example 1:
+Input: n = 6
+
+Output: true
+
+Explanation: Proper divisors of 6 are 1, 2, 3.
+
+1 + 2 + 3 = 6.
