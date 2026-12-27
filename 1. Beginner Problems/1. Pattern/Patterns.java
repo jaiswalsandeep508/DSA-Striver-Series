@@ -21,7 +21,8 @@ public class Patterns {
         // pattern18(5);
         // pattern19(5);
         // pattern20(5);
-        pattern21(5);
+        // pattern21(5);
+        pattern22(5);
     }
 
     public static void pattern1(int n) {
@@ -333,4 +334,17 @@ public class Patterns {
             System.out.println();
         }
     }
+
+    public static void pattern22(int n) {
+    for(int i = 0; i < 2*n-1; i++) {
+      for(int j = 0; j < 2*n-1; j++) {
+        int top = i;
+        int left = j;
+        int right = (2*n-2) - j;
+        int bottom = (2*n-2) - i;
+        System.out.print(n - Math.min(Math.min(top, left),Math.min(bottom, right)) + " ");
+      }
+      System.out.println();
+    }
+  }
 }
