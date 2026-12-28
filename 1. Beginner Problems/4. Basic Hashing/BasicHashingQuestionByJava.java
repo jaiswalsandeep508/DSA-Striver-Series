@@ -3,10 +3,38 @@ import java.util.*;
 public class BasicHashingQuestionByJava {
     
     public static void main(String[] args) {
-        int[] arr = {2,4,6,2,4,2,6,6,6,4,4};
+        int[] arr = {1, 2, 2, 3, 3, 3};
         // heighestOccurrenceElement(arr);
-        secondHighestOccurrenceElement(arr);
+        // secondHighestOccurrenceElement(arr);
+        sumOfHeightestAndLowestOccurrenceElement(arr);
     }
+
+    public static void sumOfHeightestAndLowestOccurrenceElement(int[] arr) {
+        int highestOccurence = 0;
+        int lowestOccurence = Integer.MAX_VALUE;
+        Map<Integer, Integer> map = new HashMap<>();
+        for (int num : arr) {
+            map.put(num, map.getOrDefault(num, 0) + 1);
+            highestOccurence = Math.max(highestOccurence, map.get(num));
+        }
+        for (int num : arr) {
+            if (map.get(num) < lowestOccurence) {
+                lowestOccurence = map.get(num);
+            }
+        }
+        int smallestElementWithHighestOccurrence = Integer.MAX_VALUE;
+        int smallestElementWithLowestOccurrence = Integer.MAX_VALUE;
+        for (Map.Entry<Integer, Integer> entry : map.entrySet()) {
+            if (entry.getValue() == highestOccurence) {
+                smallestElementWithHighestOccurrence = Math.min(smallestElementWithHighestOccurrence, entry.getKey());
+            } else if (entry.getValue() == lowestOccurence) {
+                smallestElementWithLowestOccurrence = Math.min(smallestElementWithLowestOccurrence, entry.getKey());
+            }
+        }
+        int sum = smallestElementWithHighestOccurrence + smallestElementWithLowestOccurrence;
+        System.out.println("Sum of elements with highest and lowest occurrence: " + sum);
+    }
+
 
     public static void secondHighestOccurrenceElement(int[] arr) {
         int highestOccurence = 0;

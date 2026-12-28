@@ -26,3 +26,16 @@ Output: 2
 Explanation:
 
 The number 2 appears the second most (2 times) and number 3 appears the most(3 times). 
+
+
+
+------------------------------------------3. Sum of Highest and Lowest Frequencyt ---------------------------------------------
+Sum of Highest and Lowest Frequency
+Given an array of n integers, find the sum of the frequencies of the highest occurring number and lowest occurring number.
+
+Example 1:
+Input: arr = [1, 2, 2, 3, 3, 3]
+
+Output: 4
+
+Explanation: The highest frequency is 3 (element 3), and the lowest frequency is 1 (element 1). Their sum is 3 + 1 = 4.
