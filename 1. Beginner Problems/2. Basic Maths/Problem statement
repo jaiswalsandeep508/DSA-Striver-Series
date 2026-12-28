@@ -167,3 +167,17 @@ Output: 12
 Explanation: 4 * 3 = 12, 6 * 2 = 12.
 
 12 is the lowest integer that is divisible both 4 and 6.
+
+
+
+------------------------------------------13. Divisors of a Number ---------------------------------------------
+You are given an integer n. You need to find all the divisors of n. Return all the divisors of n as an array or list in a sorted order.
+
+A number which completely divides another number is called it's divisor.
+
+Example 1:
+Input: n = 6
+
+Output = [1, 2, 3, 6]
+
+Explanation: The divisors of 6 are 1, 2, 3, 6.
