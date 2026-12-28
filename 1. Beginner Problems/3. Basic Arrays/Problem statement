@@ -31,3 +31,15 @@ Input: n = 5, arr = [1,2,3,4,5]
 Output: True
 
 Explanation: The given array is sorted i.e Every element in the array is smaller than or equals to its next values, So the answer is True.
+
+
+
+------------------------------------------4. Reverse an array ---------------------------------------------
+Reverse the elements of the given array in place. Modify the original array using O(1) extra space.
+
+Example 1:
+Input: n=5, arr = [1,2,3,4,5]
+
+Output: [5,4,3,2,1]
+
+Explanation: The reverse of the array [1,2,3,4,5] is [5,4,3,2,1]
