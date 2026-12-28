@@ -8,7 +8,31 @@ public class BasicQuestionByJava {
         // factorial(5);
         // isArmstrong(153);
         // isPerfectNumber(28);
-        isPrime(6);
+        // isPrime(6);
+        countNumberOfPrimes(6);
+    }
+
+    public static void countNumberOfPrimes(int n) {
+        int count = 0;
+        for(int i = 2; i <= n; i++) {
+            if(isPrimeHelper(i)) {
+                count++;
+            }
+        }
+        System.out.println(count);
+    }
+
+    public static boolean isPrimeHelper(int n) {
+        if(n <= 1) {
+            return false;
+        }
+        for(int i = 2; i <= Math.sqrt(n); i++) {
+            if(n % i == 0) {
+                return false;
+            }
+        }
+
+        return true;
     }
 
     public static void isPrime(int n) {
@@ -24,6 +48,7 @@ public class BasicQuestionByJava {
         }
         System.out.println("Prime");
     }
+
     public static void isPerfectNumber(int n) {
         int sum = 0;
         for(int i = 1; i <= n/2; i++) {
