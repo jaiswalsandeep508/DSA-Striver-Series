@@ -7,9 +7,23 @@ public class BasicQuestionByJava {
         // largestDigit(-1234567);
         // factorial(5);
         // isArmstrong(153);
-        isPerfectNumber(28);
+        // isPerfectNumber(28);
+        isPrime(6);
     }
 
+    public static void isPrime(int n) {
+        if(n <= 1) {
+            System.out.println("Not Prime");
+            return;
+        }
+        for(int i = 2; i <= Math.sqrt(n); i++) {
+            if(n % i == 0) {
+                System.out.println("Not Prime");
+                return;
+            }
+        }
+        System.out.println("Prime");
+    }
     public static void isPerfectNumber(int n) {
         int sum = 0;
         for(int i = 1; i <= n/2; i++) {
