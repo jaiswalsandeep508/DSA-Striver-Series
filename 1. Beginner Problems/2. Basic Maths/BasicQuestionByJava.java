@@ -9,7 +9,40 @@ public class BasicQuestionByJava {
         // isArmstrong(153);
         // isPerfectNumber(28);
         // isPrime(6);
-        countNumberOfPrimes(6);
+        // countNumberOfPrimes(10);
+        gcd(12, 18);
+    }
+
+    // public static void gcd(int a, int b) {
+    //     while (b != 0) {
+    //         int temp = b;
+    //         b = a % b;
+    //         a = temp;
+    //     }
+    //     System.out.println(a);
+    // }
+
+    // public static void gcd(int a, int b) {
+    //     if (b == 0) {
+    //         System.out.println(a);
+    //         return;
+    //     }
+    //     gcd(b, a % b);
+    // }
+
+    public static void gcd(int a, int b) {
+        while (a>0 && b>0) {
+            if (a > b) {
+                a = a % b;
+            } else {
+                b = b % a;
+            }
+        }
+        if (a == 0) {
+            System.out.println(b);
+        } else {
+            System.out.println(a);
+        }
     }
 
     public static void countNumberOfPrimes(int n) {
