@@ -7,3 +7,14 @@ Input: n=5, arr = [1,2,3,4,5]
 Output: 15
 
 Explanation: Sum of all the elements is 1+2+3+4+5 = 15
+
+
+------------------------------------------2. Count of odd numbers in Array ---------------------------------------------
+Given an array of n elements. The task is to return the count of the number of odd numbers in the array.
+
+Example 1:
+Input: n=5, array = [1,2,3,4,5]
+
+Output: 3
+
+Explanation: The three odd elements are (1,3,5).
