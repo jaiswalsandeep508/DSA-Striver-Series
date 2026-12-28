@@ -10,7 +10,23 @@ public class BasicQuestionByJava {
         // isPerfectNumber(28);
         // isPrime(6);
         // countNumberOfPrimes(10);
-        gcd(12, 18);
+        // gcd(4, 6);
+        lcm(4,6);
+    }
+
+    public static void lcm(int a, int b) {
+        int gcdValue = gcdHelper(a, b);
+        int lcmValue = (a * b) / gcdValue;
+        System.out.println(lcmValue);
+    }
+
+    public static int gcdHelper(int a, int b) {
+        while (b != 0) {
+            int temp = b;
+            b = a % b;
+            a = temp;
+        }
+        return a;
     }
 
     // public static void gcd(int a, int b) {
