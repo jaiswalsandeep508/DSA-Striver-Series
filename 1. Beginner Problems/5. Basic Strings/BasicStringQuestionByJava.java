@@ -3,7 +3,20 @@ public class BasicStringQuestionByJava {
         char[] s = {'h', 'e', 'l', 'l', 'o'};
 
         // reverseStringInPlace(s);
-        checkPalindrome("raC0e0car");
+        // checkPalindrome("raC0e0car");
+        largestOddNumberInString("5347");
+    }
+
+    public static void largestOddNumberInString(String num) {
+        int i = num.length() - 1;
+        while (i >= 0) {
+            if ((num.charAt(i) - '0') % 2 != 0) {
+                System.out.println("Largest odd number in string: " + num.substring(0, i + 1));
+                return;
+            }
+            i--;
+        }
+        System.out.println("No odd number found in the string.");
     }
 
     public static void checkPalindrome(String s) {
