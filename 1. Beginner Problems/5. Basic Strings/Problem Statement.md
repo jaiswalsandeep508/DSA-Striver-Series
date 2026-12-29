@@ -105,3 +105,19 @@ After performing 2 shifts we can achieve the goal string from string s.
 After first shift the string s is => bcdea
 
 After second shift the string s is => cdeab.
+
+
+
+------------------------------------------7. Valid Anagram ---------------------------------------------
+Given two strings s and t, return true if t is an anagram of s, and false otherwise.
+
+An Anagram is a word or phrase formed by rearranging the letters of a different word or phrase, typically using all the original letters exactly once.
+
+Example 1:
+Input : s = "anagram" , t = "nagaram"
+
+Output : true
+
+Explanation :
+
+We can rearrange the characters of string s to get string t as frequency of all characters from both strings is same.

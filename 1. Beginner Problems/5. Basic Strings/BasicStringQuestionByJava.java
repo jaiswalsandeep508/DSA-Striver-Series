@@ -6,8 +6,32 @@ public class BasicStringQuestionByJava {
         // checkPalindrome("raC0e0car");
         // largestOddNumberInString("5347");
         // longestCommonPrefix(new String[]{"flower", "flow", "flight"});
-        isomorphicStrings("egg", "add");
-        rotateString1AndcheckEqualsToString2("abcde", "cdeab");
+        // isomorphicStrings("egg", "add");
+        // rotateString1AndcheckEqualsToString2("abcde", "cdeab");
+        validAnagram("anagram", "nagaram");
+    }
+
+    public static void validAnagram(String s, String t) {
+        if (s.length() != t.length()) {
+            System.out.println("Strings are not anagrams.");
+            return;
+        }
+
+        int[] count = new int[26];
+
+        for (int i = 0; i < s.length(); i++) {
+            count[s.charAt(i) - 'a']++;
+            count[t.charAt(i) - 'a']--;
+        }
+
+        for (int i = 0; i < 26; i++) {
+            if (count[i] != 0) {
+                System.out.println("Strings are not anagrams.");
+                return;
+            }
+        }
+
+        System.out.println("Strings are anagrams.");
     }
 
     public static void rotateString1AndcheckEqualsToString2(String s1, String s2) {
