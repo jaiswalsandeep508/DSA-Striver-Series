@@ -5,8 +5,36 @@ public class BasicStringQuestionByJava {
         // reverseStringInPlace(s);
         // checkPalindrome("raC0e0car");
         // largestOddNumberInString("5347");
-        longestCommonPrefix(new String[]{"flower", "flow", "flight"});
+        // longestCommonPrefix(new String[]{"flower", "flow", "flight"});
+        isomorphicStrings("egg", "add");
     }
+
+    public static void isomorphicStrings(String s, String t) {
+        if (s.length() != t.length()) {
+            System.out.println("Strings are not isomorphic.");
+            return;
+        }
+
+        int[] mapS = new int[256];
+        int[] mapT = new int[256];
+
+        for (int i = 0; i < s.length(); i++) {
+            char charS = s.charAt(i);
+            char charT = t.charAt(i);
+
+            if (mapS[charS] != mapT[charT]) {
+                System.out.println("Strings are not isomorphic.");
+                return;
+            }
+
+            mapS[charS] = i + 1;
+            mapT[charT] = i + 1;
+        }
+
+        System.out.println("Strings are isomorphic.");
+    }
+    
+
 
     public static void longestCommonPrefix(String[] strs) {
 
