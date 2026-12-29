@@ -7,6 +7,22 @@ public class BasicStringQuestionByJava {
         // largestOddNumberInString("5347");
         // longestCommonPrefix(new String[]{"flower", "flow", "flight"});
         isomorphicStrings("egg", "add");
+        rotateString1AndcheckEqualsToString2("abcde", "cdeab");
+    }
+
+    public static void rotateString1AndcheckEqualsToString2(String s1, String s2) {
+        if (s1.length() != s2.length()) {
+            System.out.println("Strings are not equal after rotation.");
+            return;
+        }
+
+        String concatenated = s1 + s1;
+
+        if (concatenated.contains(s2)) {
+            System.out.println("Strings are equal after rotation.");
+        } else {
+            System.out.println("Strings are not equal after rotation.");
+        }
     }
 
     public static void isomorphicStrings(String s, String t) {
