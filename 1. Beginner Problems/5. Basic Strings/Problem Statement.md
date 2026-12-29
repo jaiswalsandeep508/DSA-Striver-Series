@@ -48,3 +48,19 @@ Explanation :
 The odd numbers formed by given strings are --> 5, 3, 53, 347, 5347.
 
 So the largest among all the possible odd numbers for given string is 5347.
+
+
+
+------------------------------------------4. Longest Common Prefix ---------------------------------------------
+Write a function to find the longest common prefix string amongst an array of strings.
+
+If there is no common prefix, return an empty string "".
+
+Example 1:
+Input : str = ["flowers" , "flow" , "fly", "flight" ]
+
+Output : "fl"
+
+Explanation :
+
+All strings given in array contains common prefix "fl".

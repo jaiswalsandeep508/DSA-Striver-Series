@@ -4,8 +4,43 @@ public class BasicStringQuestionByJava {
 
         // reverseStringInPlace(s);
         // checkPalindrome("raC0e0car");
-        largestOddNumberInString("5347");
+        // largestOddNumberInString("5347");
+        longestCommonPrefix(new String[]{"flower", "flow", "flight"});
     }
+
+    public static void longestCommonPrefix(String[] strs) {
+
+        if (strs == null || strs.length == 0) {
+            System.out.println("Longest common prefix: \"\"");
+            return;
+        }
+
+        String prefix = strs[0];
+
+        if (prefix == null) {
+            System.out.println("Longest common prefix: \"\"");
+            return;
+        }
+
+        for (int i = 0; i < prefix.length(); i++) {
+
+            for (int j = 1; j < strs.length; j++) {
+
+                if (strs[j] == null ||
+                    i >= strs[j].length() ||
+                    prefix.charAt(i) != strs[j].charAt(i)) {
+
+                    prefix = prefix.substring(0, i);
+                    System.out.println("Longest common prefix: \"" + prefix + "\"");
+                    return;
+                }
+            }
+        }
+
+        System.out.println("Longest common prefix: \"" + prefix + "\"");
+    }
+
+
 
     public static void largestOddNumberInString(String num) {
         int i = num.length() - 1;
@@ -18,6 +53,8 @@ public class BasicStringQuestionByJava {
         }
         System.out.println("No odd number found in the string.");
     }
+
+    
 
     public static void checkPalindrome(String s) {
         s = s.replaceAll("[^a-zA-Z0-9]", "").toLowerCase();
