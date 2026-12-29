@@ -2,7 +2,24 @@ public class BasicStringQuestionByJava {
     public static void main (String args[]) {
         char[] s = {'h', 'e', 'l', 'l', 'o'};
 
-        reverseStringInPlace(s);
+        // reverseStringInPlace(s);
+        checkPalindrome("raC0e0car");
+    }
+
+    public static void checkPalindrome(String s) {
+        s = s.replaceAll("[^a-zA-Z0-9]", "").toLowerCase();
+        int left = 0;
+        int right = s.length() - 1;
+        boolean isPalindrome = true;
+        while (left < right) {
+            if (s.charAt(left) != s.charAt(right)) {
+                isPalindrome = false;
+                break;
+            }
+            left++;
+            right--;
+        }
+        System.out.println("Is palindrome: " + isPalindrome);
     }
 
     public static void reverseStringInPlace(char[] s) {
