@@ -4,10 +4,22 @@ public class BasicRecursionQuestionsByJava {
         // System.out.println("Sum of numbers: " + sumOfNumbers(4));  //Functional recursion
 
         // 2. Factorial
-        factorial(5,1);  //Parametrized recursion
+        // factorial(5,1);  //Parametrized recursion
+
+        // 3. Sum of Array Elements II
+        sumOfArrayElements(new int[] {1,2,4,1},0,0); //Parametrized Recursion
 
     }
 
+    public static void sumOfArrayElements(int [] arr,int i, int sum){
+        if(i>arr.length-1){
+            System.out.println(sum);
+            return;
+        }
+
+        sumOfArrayElements(arr, i+1, sum+arr[i]);
+    }
+    
     public static void factorial(int n,int fact){
         if(n==0) {
             System.out.println(fact);
