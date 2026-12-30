@@ -8,9 +8,39 @@ public class BasicStringQuestionByJava {
         // longestCommonPrefix(new String[]{"flower", "flow", "flight"});
         // isomorphicStrings("egg", "add");
         // rotateString1AndcheckEqualsToString2("abcde", "cdeab");
-        validAnagram("anagram", "nagaram");
+        // validAnagram("anagram", "nagaram");
+        frequencySort("tree");
+        
     }
 
+    public static void frequencySort(String s) {
+        int[] count = new int[256];
+        for (char c : s.toCharArray()) {
+            count[c]++;
+        }
+
+        StringBuilder sb = new StringBuilder();
+        while (true) {
+            int maxCount = 0;
+            char maxChar = 0;
+            for (int i = 0; i < count.length; i++) {
+                if (count[i] > maxCount) {
+                    maxCount = count[i];
+                    maxChar = (char) i;
+                }
+            }
+            if (maxCount == 0) {
+                break;
+            }
+            sb.append(maxChar);
+
+            count[maxChar] = 0;
+        }
+
+        System.out.println("Frequency sorted string: " + sb.toString());
+    }
+
+    
     public static void validAnagram(String s, String t) {
         if (s.length() != t.length()) {
             System.out.println("Strings are not anagrams.");
