@@ -14,8 +14,32 @@ public class BasicRecursionQuestionsByJava {
         // reverseString(new char[] {'h','e','l','l','o'},0,4);
 
         // 5. Check if String is Palindrome or Not
-        checkPalindrome(new char[] {'a','b','b','a'},0,3,true);
+        // checkPalindrome(new char[] {'a','b','b','a'},0,3,true);
 
+        // 6. Check if a Number is Prime or Not
+        checkPrime(4,2);
+
+    }
+
+    public static void checkPrime(int n, int i){
+
+
+        if (n <= 1) {
+            System.out.println("Not Prime");
+            return;
+        }
+
+        if(i>n/i){
+            System.out.println("Prime number ");
+            return;
+        }
+
+        if(n%i == 0){
+            System.out.println("Not Prime");
+            return;
+        }
+
+        checkPrime(n, i+1);
     }
 
     public static void checkPalindrome(char[] s,int left, int right,boolean flag){
