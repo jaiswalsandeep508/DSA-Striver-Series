@@ -25,8 +25,25 @@ public class BasicRecursionQuestionsByJava {
         // reverseArray(new int[]{1,2,3,4,5}, 0,4);
 
         // 8. Check if the Array is Sorted II
-        checkSortedArray(new int[] {1,2,3,6,5} ,0,4);
+        // checkSortedArray(new int[] {1,2,3,6,5} ,0,4);
 
+        // 9. Sum of Digits in a Given Number
+        sumOfDigits(-2,0);
+
+    }
+
+    public static void sumOfDigits(int n,int sum){
+
+        if(n==0) {
+            System.out.println(sum);
+            return;
+        }
+
+        int rem = n%10;
+        sum = sum+rem;
+        n=n/10;
+
+        sumOfDigits(n, sum);
     }
 
     public static void checkSortedArray(int[] arr, int i, int size) {

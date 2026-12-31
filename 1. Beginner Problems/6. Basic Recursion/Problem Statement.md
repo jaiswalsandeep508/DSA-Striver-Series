@@ -95,3 +95,18 @@ Input : nums = [1, 2, 3, 4, 5]
 Output : true
 
 Explanation : For all i (0 <= i < 4, using zero-based indices) it holds nums[i] <= nums[i+1], hence it is sorted and we return true.
+
+
+------------------------------------------9. Sum of Digits in a Given Number ---------------------------------------------
+Given an integer num, repeatedly add all its digits until the result has only one digit, and return it.
+
+Example 1:
+Input : num = 529
+
+Output : 7
+
+Explanation : In first iteration the digits sum will be = 5 + 2 + 9 => 16
+
+In second iteration the digits sum will be 1 + 6 => 7.
+
+Now single digit is remaining , so we return it.
