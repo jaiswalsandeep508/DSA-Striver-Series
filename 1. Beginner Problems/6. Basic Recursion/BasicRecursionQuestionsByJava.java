@@ -1,3 +1,5 @@
+import java.util.Arrays;
+
 public class BasicRecursionQuestionsByJava {
     public static void main(String[] args) {
         // 1. Sum of First N Numbers
@@ -17,8 +19,24 @@ public class BasicRecursionQuestionsByJava {
         // checkPalindrome(new char[] {'a','b','b','a'},0,3,true);
 
         // 6. Check if a Number is Prime or Not
-        checkPrime(4,2);
+        // checkPrime(4,2);
 
+        // 7. Reverse an array 2
+        reverseArray(new int[]{1,2,3,4,5}, 0,4);
+
+    }
+
+    public static void reverseArray(int[] arr,int left,int right){
+        if(left>=right) {
+            System.out.println(Arrays.toString(arr));
+            return;
+        }
+
+        int temp = arr[left];
+        arr[left] = arr[right];
+        arr[right] = temp;
+
+        reverseArray(arr, left+1, right-1);
     }
 
     public static void checkPrime(int n, int i){

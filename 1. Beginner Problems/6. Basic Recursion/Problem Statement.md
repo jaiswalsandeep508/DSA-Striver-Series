@@ -75,3 +75,12 @@ Output : true
 Explanation : The factors of 5 are 1 and 5 only.
 
 So it satisfies the prime number condition.
+
+
+------------------------------------------7. Reverse an array 2 ---------------------------------------------
+Given an array nums of n integers, return reverse of the array.
+
+Example 1:
+Input : nums = [1, 2, 3, 4, 5]
+
+Output : [5, 4, 3, 2, 1]
