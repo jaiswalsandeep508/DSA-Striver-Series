@@ -28,8 +28,18 @@ public class BasicRecursionQuestionsByJava {
         // checkSortedArray(new int[] {1,2,3,6,5} ,0,4);
 
         // 9. Sum of Digits in a Given Number
-        sumOfDigits(-2,0);
+        // sumOfDigits(-2,0);
 
+        // 10. Fibonacci Number
+        System.out.println(fibonacci(5));
+
+    }
+
+    public static int fibonacci(int n) {
+        
+        if(n<=1) return n;
+
+        return fibonacci(n-1)+fibonacci(n-2);
     }
 
     public static void sumOfDigits(int n,int sum){
