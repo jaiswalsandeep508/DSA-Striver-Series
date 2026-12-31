@@ -7,8 +7,26 @@ public class BasicRecursionQuestionsByJava {
         // factorial(5,1);  //Parametrized recursion
 
         // 3. Sum of Array Elements II
-        sumOfArrayElements(new int[] {1,2,4,1},0,0); //Parametrized Recursion
+        // sumOfArrayElements(new int[] {1,2,4,1},0,0); //Parametrized Recursion
 
+
+        // 4. Reverse a String I 
+        reverseString(new char[] {'h','e','l','l','o'},0,4);
+
+    }
+
+    public static void reverseString(char[] s,int left,int right){
+
+        if(left>=right) {
+            System.out.println(s);   
+            return;
+        }
+
+        char temp = s[left];
+        s[left] = s[right];
+        s[right] = temp;
+
+        reverseString(s, ++left, --right);
     }
 
     public static void sumOfArrayElements(int [] arr,int i, int sum){
@@ -19,7 +37,7 @@ public class BasicRecursionQuestionsByJava {
 
         sumOfArrayElements(arr, i+1, sum+arr[i]);
     }
-    
+
     public static void factorial(int n,int fact){
         if(n==0) {
             System.out.println(fact);

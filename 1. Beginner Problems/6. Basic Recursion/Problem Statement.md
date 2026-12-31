@@ -34,3 +34,15 @@ Input : nums = [1, 2, 3]
 Output : 6
 
 Explanation : The sum of elements of array is 1 + 2 + 3 => 6.
+
+
+------------------------------------------4. Reverse a String I ---------------------------------------------
+Reverse a String I
+Given an input string as an array of characters, write a function that reverses the string.
+
+Example 1:
+Input : s = ["h", "e", "l", "l", "o"]
+
+Output : ["o", "l", "l", "e", "h"]
+
+Explanation : The given string is s = "hello" and after reversing it becomes s = "olleh".
