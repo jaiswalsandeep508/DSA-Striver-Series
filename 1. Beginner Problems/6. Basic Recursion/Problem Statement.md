@@ -46,3 +46,16 @@ Input : s = ["h", "e", "l", "l", "o"]
 Output : ["o", "l", "l", "e", "h"]
 
 Explanation : The given string is s = "hello" and after reversing it becomes s = "olleh".
+
+
+------------------------------------------5. Check if String is Palindrome or Not ---------------------------------------------
+Given a string s, return true if the string is a palindrome, otherwise false.
+
+A string is called palindrome if it reads the same forward and backward. Compare characters exactly: uppercase and lowercase letters are different.
+
+Example 1:
+Input : s = "hannah"
+
+Output : true
+
+Explanation : The string when reversed is --> "hannah", which is same as original string , so we return true.

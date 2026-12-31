@@ -11,8 +11,25 @@ public class BasicRecursionQuestionsByJava {
 
 
         // 4. Reverse a String I 
-        reverseString(new char[] {'h','e','l','l','o'},0,4);
+        // reverseString(new char[] {'h','e','l','l','o'},0,4);
 
+        // 5. Check if String is Palindrome or Not
+        checkPalindrome(new char[] {'a','b','b','a'},0,3,true);
+
+    }
+
+    public static void checkPalindrome(char[] s,int left, int right,boolean flag){
+
+        if(left>=right || !flag) {
+            if(!flag) {
+                System.out.println(flag);
+            } else System.out.println(flag);
+            return;      
+        }
+
+        if(s[left] != s[right]) flag=false;
+
+        checkPalindrome(s, left+1, right-1, flag);
     }
 
     public static void reverseString(char[] s,int left,int right){
