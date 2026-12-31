@@ -22,8 +22,26 @@ public class BasicRecursionQuestionsByJava {
         // checkPrime(4,2);
 
         // 7. Reverse an array 2
-        reverseArray(new int[]{1,2,3,4,5}, 0,4);
+        // reverseArray(new int[]{1,2,3,4,5}, 0,4);
 
+        // 8. Check if the Array is Sorted II
+        checkSortedArray(new int[] {1,2,3,6,5} ,0,4);
+
+    }
+
+    public static void checkSortedArray(int[] arr, int i, int size) {
+
+        if(i == size) {
+            System.out.println(true);
+            return;
+        }
+        
+        if(arr[i] > arr[i+1]) {
+            System.out.println(false);
+            return;
+        }
+
+        checkSortedArray(arr, i+1, size);
     }
 
     public static void reverseArray(int[] arr,int left,int right){
