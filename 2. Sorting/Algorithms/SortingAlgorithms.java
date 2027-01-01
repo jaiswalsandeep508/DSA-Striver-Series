@@ -4,7 +4,27 @@ public class SortingAlgorithms {
         
         int[] arr = new int[] {3,6,2,5,1,4};
         // 1. Selection Sort
-        selectionSort(arr);
+        // selectionSort(arr);
+
+        // 2. Bubble Sort
+        bubbleSort(arr);
+    }
+
+    public static void bubbleSort(int[] arr){
+
+        for(int i=0;i<arr.length;i++){
+            for(int j=1;j<arr.length-i;j++){
+                if(arr[j] < arr[j-1]){
+                    int temp = arr[j];
+                    arr[j] = arr[j-1];
+                    arr[j-1] = temp;
+                }
+            }
+        }
+
+        for (int i : arr) {
+            System.out.print(i);
+        }
     }
 
     public static void selectionSort(int[] arr){
