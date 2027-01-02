@@ -16,9 +16,33 @@ public class SortingAlgorithms {
         // mergeSort(arr, 0, arr.length - 1);
 
         // 5. Quick Sorting
-        quickSort(arr,0,arr.length-1);
+        // quickSort(arr,0,arr.length-1);
+
+        // 6. Recursive Bubble Sort
+        recusiveBubbleSort(arr,arr.length);
 
         System.out.println(java.util.Arrays.toString(arr));
+    }
+
+    public static void recusiveBubbleSort(int[] arr, int n) {
+
+        // Base condition
+        if (n == 1) {
+            return;
+        }
+
+        // One complete pass
+        for (int i = 0; i < n - 1; i++) {
+
+            if (arr[i] > arr[i + 1]) {
+                int temp = arr[i];
+                arr[i] = arr[i + 1];
+                arr[i + 1] = temp;
+            }
+        }
+
+        // Recursive call for remaining unsorted portion
+        recusiveBubbleSort(arr, n - 1);
     }
 
     public static void quickSort(int[] arr, int low, int high){

@@ -74,4 +74,12 @@ Explanation: 1 <= 3 <= 4 <= 5 <= 7.
 Thus the array is sorted in non-decreasing order.
 
 
+------------------------------------------6. Recursive Bubble Sort ---------------------------------------------
+Given an array of integers nums, arrange its elements in non-decreasing order using Recursive Bubble Sort and not any built-in sorting functions. Non-decreasing order means that each number is greater than or equal to the number before it.
 
+Example 1
+Input : nums = [4, 1, 3, 2]
+
+Output : [1, 2, 3, 4]
+
+Explanation : In increasing order, 1 comes first, followed by 2, 3, and 4.
